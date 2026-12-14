@@ -85,3 +85,6 @@ def removes_any(patch: object) -> bool:
 
 def touches(document: object, patch: object) -> bool:
     return added_count(document, patch) + replaced_count(document, patch) > 0
+
+def adds_any(document: object, patch: object) -> bool:
+    return added_count(document, patch) > 0
